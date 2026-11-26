@@ -38,6 +38,10 @@ This repository contains the Aristiun Threat Modeling Framework, a comprehensive
 * **Alignment & Integration:** Aligns and integrates with existing architecture, development, and security processes within an enterprise environment.
 * **Flexibility:**  Can be used at any stage of the development lifecycle, allowing for both proactive threat modeling and retrospective assessments. 
 
+**2026 AI update:**
+
+In November 2026 the framework was updated for AI as it is used today. Nineteen threat and requirement pairs were added across the nine core areas, covering AI agents and their credentials, assistants that search company documents, prompt injection, tool permissions for agents, stopping an agent, AI coding assistants, AI spend, model changes by providers, and AI features inside existing software. All pairs, with the 2026 additions marked, are in [Core-Threats-and-Requirements.md](Core-Threats-and-Requirements.md). The framework is also published at [ayurak.com/threat-modeling-framework](https://ayurak.com/threat-modeling-framework).
+
 **Using the Threat Modeling Framework:**
 
 1. **Input to the Framework:**  Start by gathering relevant information about the application, including its purpose, target users, regulatory requirements, applicable security policies, relevant threat intelligence, and potential threat actors.
@@ -71,4 +75,4 @@ For any questions or feedback, please contact info@aristiun.com.
 
 **We hope this framework helps you build more secure systems and applications!**
 
-**Initiative by Nick Kirtley & Tejvir Singh at [Aristiun](https://www.aristiun.com) & [Threat-Modeling](https://threat-modeling.com).**
+**Author: Tejvir Singh, [Aristiun](https://www.aristiun.com). Version 1.0 (27 July 2024) was co-written with Nick Kirtley.**
